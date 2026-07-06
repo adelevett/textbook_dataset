@@ -1,0 +1,183 @@
+{
+  "source_labelme": "vlm_layout_pipeline\\data\\annotation\\labelme_dataset\\E_Earth_Through_Time_10th_ed_very_sm_PDF__CH_13_pg_384_393_Earth_Through_Time_10th_ed__dddd813260__page_0003.json",
+  "image_path": "E_Earth_Through_Time_10th_ed_very_sm_PDF__CH_13_pg_384_393_Earth_Through_Time_10th_ed__dddd813260__page_0003.png",
+  "image_width": 1230,
+  "image_height": 1590,
+  "region_count": 6,
+  "regions": [
+    {
+      "reading_order": 1,
+      "base": 1,
+      "group": 0,
+      "label": "number",
+      "bbox": [
+        115.06098175048827,
+        79.58140563964844,
+        155.24853515625,
+        98.4213638305664
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "number",
+          "bbox": [
+            115.06098175048827,
+            79.58140563964844,
+            155.24853515625,
+            98.4213638305664
+          ],
+          "code": 1
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 2,
+      "base": 2,
+      "group": 0,
+      "label": "header",
+      "bbox": [
+        158.96842956542966,
+        78.20012664794922,
+        424.8019714355468,
+        101.1463623046875
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "header",
+          "bbox": [
+            158.96842956542966,
+            78.20012664794922,
+            424.8019714355468,
+            101.1463623046875
+          ],
+          "code": 2
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 3,
+      "base": 3,
+      "group": 0,
+      "label": "image",
+      "bbox": [
+        121.92184448242186,
+        126.72256469726562,
+        887.2595825195312,
+        1135.0604248046875
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "image",
+          "bbox": [
+            121.92184448242186,
+            126.72256469726562,
+            887.2595825195312,
+            1135.0604248046875
+          ],
+          "code": 3
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 4,
+      "base": 4,
+      "group": 0,
+      "label": "figure_title",
+      "bbox": [
+        110.44303894042969,
+        1163.3499755859375,
+        852.8651733398436,
+        1212.2318115234375
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "figure_title",
+          "bbox": [
+            110.44303894042969,
+            1163.3499755859375,
+            852.8651733398436,
+            1212.2318115234375
+          ],
+          "code": 4
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 5,
+      "base": 5,
+      "group": 0,
+      "label": "text",
+      "bbox": [
+        109.8475341796875,
+        1243.133544921875,
+        578.1189575195312,
+        1485.9637451171875
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            109.8475341796875,
+            1243.133544921875,
+            578.1189575195312,
+            1485.9637451171875
+          ],
+          "code": 5
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 6,
+      "base": 6,
+      "group": 0,
+      "label": "text",
+      "bbox": [
+        600.2628173828125,
+        1243.26416015625,
+        1068.008056640625,
+        1486.3664550781248
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            600.2628173828125,
+            1243.26416015625,
+            1068.008056640625,
+            1486.3664550781248
+          ],
+          "code": 6
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    }
+  ]
+}

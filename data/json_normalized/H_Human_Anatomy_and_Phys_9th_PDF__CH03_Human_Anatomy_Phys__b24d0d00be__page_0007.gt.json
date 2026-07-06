@@ -1,0 +1,183 @@
+{
+  "source_labelme": "vlm_layout_pipeline\\data\\annotation\\labelme_dataset\\H_Human_Anatomy_and_Phys_9th_PDF__CH03_Human_Anatomy_Phys__b24d0d00be__page_0007.json",
+  "image_path": "H_Human_Anatomy_and_Phys_9th_PDF__CH03_Human_Anatomy_Phys__b24d0d00be__page_0007.png",
+  "image_width": 1296,
+  "image_height": 1566,
+  "region_count": 6,
+  "regions": [
+    {
+      "reading_order": 1,
+      "base": 1,
+      "group": 0,
+      "label": "doc_title",
+      "bbox": [
+        84.56362915039062,
+        33.21846389770508,
+        443.21917724609375,
+        69.1425552368164
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "doc_title",
+          "bbox": [
+            84.56362915039062,
+            33.21846389770508,
+            443.21917724609375,
+            69.1425552368164
+          ],
+          "code": 1
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 2,
+      "base": 2,
+      "group": 0,
+      "label": "figure_title",
+      "bbox": [
+        83.82366943359375,
+        124.00423431396484,
+        825.997802734375,
+        210.06210327148438
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "figure_title",
+          "bbox": [
+            83.82366943359375,
+            124.00423431396484,
+            825.997802734375,
+            210.06210327148438
+          ],
+          "code": 2
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 3,
+      "base": 3,
+      "group": 0,
+      "label": "figure_title",
+      "bbox": [
+        66.19269561767578,
+        309.4605712890625,
+        515.8325805664062,
+        456.3713073730469
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "figure_title",
+          "bbox": [
+            66.19269561767578,
+            309.4605712890625,
+            515.8325805664062,
+            456.3713073730469
+          ],
+          "code": 3
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 4,
+      "base": 4,
+      "group": 0,
+      "label": "image",
+      "bbox": [
+        607.7201538085938,
+        279.0158386230469,
+        1154.6351318359375,
+        464.5882263183594
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "image",
+          "bbox": [
+            607.7201538085938,
+            279.0158386230469,
+            1154.6351318359375,
+            464.5882263183594
+          ],
+          "code": 4
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 5,
+      "base": 9,
+      "group": 0,
+      "label": "image",
+      "bbox": [
+        5.9545454545454675,
+        561.4090909090909,
+        1283.2272727272727,
+        1397.7727272727273
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "image",
+          "bbox": [
+            5.9545454545454675,
+            561.4090909090909,
+            1283.2272727272727,
+            1397.7727272727273
+          ],
+          "code": 9
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 6,
+      "base": 15,
+      "group": 0,
+      "label": "footer",
+      "bbox": [
+        69.41473388671875,
+        1503.8255615234375,
+        97.36849975585938,
+        1527.7685546875
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "footer",
+          "bbox": [
+            69.41473388671875,
+            1503.8255615234375,
+            97.36849975585938,
+            1527.7685546875
+          ],
+          "code": 15
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    }
+  ]
+}

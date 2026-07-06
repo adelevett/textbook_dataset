@@ -1,0 +1,514 @@
+{
+  "source_labelme": "vlm_layout_pipeline\\data\\annotation\\labelme_dataset\\A_American_Gov_Cust_2012_9781121757899_PDF__CH_04_Pg_121_Amer_Gov_Cust__c1044b5187__page_0003.json",
+  "image_path": "A_American_Gov_Cust_2012_9781121757899_PDF__CH_04_Pg_121_Amer_Gov_Cust__c1044b5187__page_0003.png",
+  "image_width": 1224,
+  "image_height": 1584,
+  "region_count": 17,
+  "regions": [
+    {
+      "reading_order": 1,
+      "base": 1,
+      "group": 0,
+      "label": "number",
+      "bbox": [
+        91.11414337158203,
+        87.1319351196289,
+        138.75205993652344,
+        110.99674224853516
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "number",
+          "bbox": [
+            91.11414337158203,
+            87.1319351196289,
+            138.75205993652344,
+            110.99674224853516
+          ],
+          "code": 1
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 2,
+      "base": 2,
+      "group": 0,
+      "label": "header",
+      "bbox": [
+        198.1800994873047,
+        88.64119720458984,
+        431.6036071777344,
+        109.10346221923828
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "header",
+          "bbox": [
+            198.1800994873047,
+            88.64119720458984,
+            431.6036071777344,
+            109.10346221923828
+          ],
+          "code": 2
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 3,
+      "base": 3,
+      "group": 1,
+      "label": "text",
+      "bbox": [
+        712.4930419921875,
+        219.48023986816406,
+        1074.750732421875,
+        374.08526611328125
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 1,
+          "eop": 99,
+          "label": "text",
+          "bbox": [
+            712.4930419921875,
+            219.48023986816406,
+            1074.750732421875,
+            374.08526611328125
+          ],
+          "code": 3010199
+        }
+      ],
+      "continued_from_prev_page": true,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 4,
+      "base": 4,
+      "group": 0,
+      "label": "text",
+      "bbox": [
+        712.2973022460938,
+        374.4413146972656,
+        1075.63671875,
+        744.4779663085938
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            712.2973022460938,
+            374.4413146972656,
+            1075.63671875,
+            744.4779663085938
+          ],
+          "code": 4
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 5,
+      "base": 5,
+      "group": 1,
+      "label": "text",
+      "bbox": [
+        363.26641845703125,
+        745.0787963867188,
+        1076.610372876364,
+        1095.996826171875
+      ],
+      "fragment_count": 2,
+      "fragments": [
+        {
+          "order": 1,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            714.4803069583952,
+            745.0787963867188,
+            1076.610372876364,
+            1050.896728515625
+          ],
+          "code": 50101
+        },
+        {
+          "order": 2,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            363.26641845703125,
+            1050.832275390625,
+            1074.9796142578125,
+            1095.996826171875
+          ],
+          "code": 50102
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 6,
+      "base": 6,
+      "group": 1,
+      "label": "image",
+      "bbox": [
+        60.352447509765625,
+        186.16448974609375,
+        680.9550170898438,
+        413.85693359375
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "image",
+          "bbox": [
+            60.352447509765625,
+            186.16448974609375,
+            680.9550170898438,
+            413.85693359375
+          ],
+          "code": 601
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 7,
+      "base": 6,
+      "group": 2,
+      "label": "paragraph_title",
+      "bbox": [
+        83.30751037597656,
+        457.849853515625,
+        648.7492065429688,
+        491.2774963378906
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "paragraph_title",
+          "bbox": [
+            83.30751037597656,
+            457.849853515625,
+            648.7492065429688,
+            491.2774963378906
+          ],
+          "code": 602
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 8,
+      "base": 7,
+      "group": 0,
+      "label": "table",
+      "bbox": [
+        21.79595947265625,
+        506.3681335449219,
+        692.5936889648438,
+        724.622314453125
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "table",
+          "bbox": [
+            21.79595947265625,
+            506.3681335449219,
+            692.5936889648438,
+            724.622314453125
+          ],
+          "code": 7
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 9,
+      "base": 8,
+      "group": 0,
+      "label": "paragraph_title",
+      "bbox": [
+        84.62187194824219,
+        739.2967529296875,
+        228.29891967773438,
+        767.5657348632812
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "paragraph_title",
+          "bbox": [
+            84.62187194824219,
+            739.2967529296875,
+            228.29891967773438,
+            767.5657348632812
+          ],
+          "code": 8
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 10,
+      "base": 10,
+      "group": 0,
+      "label": "aside_text",
+      "bbox": [
+        84.4961166381836,
+        776.7543334960938,
+        633.7409057617188,
+        845.4044799804688
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "aside_text",
+          "bbox": [
+            84.4961166381836,
+            776.7543334960938,
+            633.7409057617188,
+            845.4044799804688
+          ],
+          "code": 10
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 11,
+      "base": 11,
+      "group": 0,
+      "label": "aside_text",
+      "bbox": [
+        83.5207290649414,
+        849.0357055664062,
+        631.5696411132812,
+        915.0362548828125
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "aside_text",
+          "bbox": [
+            83.5207290649414,
+            849.0357055664062,
+            631.5696411132812,
+            915.0362548828125
+          ],
+          "code": 11
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 12,
+      "base": 12,
+      "group": 0,
+      "label": "aside_text",
+      "bbox": [
+        84.18993377685547,
+        919.3720703125,
+        635.3290405273438,
+        963.6836547851562
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "aside_text",
+          "bbox": [
+            84.18993377685547,
+            919.3720703125,
+            635.3290405273438,
+            963.6836547851562
+          ],
+          "code": 12
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 13,
+      "base": 13,
+      "group": 0,
+      "label": "vision_footnote",
+      "bbox": [
+        82.15617370605469,
+        1000.716064453125,
+        697.5510864257812,
+        1033.8060302734375
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "vision_footnote",
+          "bbox": [
+            82.15617370605469,
+            1000.716064453125,
+            697.5510864257812,
+            1033.8060302734375
+          ],
+          "code": 13
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 14,
+      "base": 15,
+      "group": 0,
+      "label": "paragraph_title",
+      "bbox": [
+        366.03118896484375,
+        1136.3370361328125,
+        918.0668334960938,
+        1193.172119140625
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "paragraph_title",
+          "bbox": [
+            366.03118896484375,
+            1136.3370361328125,
+            918.0668334960938,
+            1193.172119140625
+          ],
+          "code": 15
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 15,
+      "base": 16,
+      "group": 0,
+      "label": "text",
+      "bbox": [
+        364.64501953125,
+        1203.812744140625,
+        1075.862060546875,
+        1468.1099853515625
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            364.64501953125,
+            1203.812744140625,
+            1075.862060546875,
+            1468.1099853515625
+          ],
+          "code": 16
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 16,
+      "base": 17,
+      "group": 0,
+      "label": "footer",
+      "bbox": [
+        150.5502471923828,
+        1502.4954833984375,
+        358.149169921875,
+        1523.168212890625
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "footer",
+          "bbox": [
+            150.5502471923828,
+            1502.4954833984375,
+            358.149169921875,
+            1523.168212890625
+          ],
+          "code": 17
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 17,
+      "base": 18,
+      "group": 0,
+      "label": "number",
+      "bbox": [
+        84.97041320800781,
+        1502.7716064453125,
+        118.05845642089844,
+        1522.8511962890625
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "number",
+          "bbox": [
+            84.97041320800781,
+            1502.7716064453125,
+            118.05845642089844,
+            1522.8511962890625
+          ],
+          "code": 18
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    }
+  ]
+}

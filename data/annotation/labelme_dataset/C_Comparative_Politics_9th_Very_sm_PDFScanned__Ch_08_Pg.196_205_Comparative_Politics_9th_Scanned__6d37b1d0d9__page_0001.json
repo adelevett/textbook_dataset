@@ -1,0 +1,149 @@
+{
+  "version": "6.3.1.dev19+g6035ac71d",
+  "flags": {},
+  "shapes": [
+    {
+      "pdlay_source_label": "image",
+      "pdlay_reading_order": 1,
+      "pdlay_vlm_reading_rank": 1,
+      "pdlay_raw_bbox_pdf": [
+        -0.4922904968261719,
+        52.365989685058594,
+        575.4970092773438,
+        311.53204345703125
+      ],
+      "label": "image",
+      "points": [
+        [
+          0.0,
+          104.73197937011719
+        ],
+        [
+          1150.9940185546875,
+          623.0640869140625
+        ]
+      ],
+      "group_id": 1,
+      "description": "{\"confidence\": 0.7967, \"reading_order\": 1, \"source_label\": \"image\", \"vlm_label\": \"image\", \"vlm_reading_rank\": 1}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "paragraph_title",
+      "pdlay_reading_order": 2,
+      "pdlay_vlm_reading_rank": 2,
+      "pdlay_raw_bbox_pdf": [
+        39.99083709716797,
+        318.1302795410156,
+        218.67727661132812,
+        331.0086669921875
+      ],
+      "label": "paragraph_title",
+      "points": [
+        [
+          79.98167419433594,
+          636.2605590820312
+        ],
+        [
+          437.35455322265625,
+          662.017333984375
+        ]
+      ],
+      "group_id": 2,
+      "description": "{\"confidence\": 0.473533, \"reading_order\": 2, \"source_label\": \"paragraph_title\", \"vlm_label\": \"paragraph_title\", \"vlm_reading_rank\": 2}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "table",
+      "pdlay_reading_order": 6,
+      "pdlay_vlm_reading_rank": 4,
+      "pdlay_raw_bbox_pdf": [
+        38.54161071777344,
+        399.9189453125,
+        243.10238647460938,
+        501.344482421875
+      ],
+      "label": "table",
+      "points": [
+        [
+          78.85714285714289,
+          665.7142857142857
+        ],
+        [
+          486.20477294921875,
+          1002.68896484375
+        ]
+      ],
+      "group_id": 4,
+      "description": "{\"confidence\": 0.917333, \"reading_order\": 6, \"source_label\": \"table\", \"vlm_label\": \"table\", \"vlm_reading_rank\": 4}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "paragraph_title",
+      "pdlay_reading_order": 4,
+      "pdlay_vlm_reading_rank": 5,
+      "pdlay_raw_bbox_pdf": [
+        278.087158203125,
+        372.8441467285156,
+        400.60382080078125,
+        387.3260803222656
+      ],
+      "label": "paragraph_title",
+      "points": [
+        [
+          556.17431640625,
+          745.6882934570312
+        ],
+        [
+          801.2076416015625,
+          774.6521606445312
+        ]
+      ],
+      "group_id": 5,
+      "description": "{\"confidence\": 0.437327, \"reading_order\": 4, \"source_label\": \"paragraph_title\", \"vlm_label\": \"paragraph_title\", \"vlm_reading_rank\": 5}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "content",
+      "pdlay_reading_order": 7,
+      "pdlay_vlm_reading_rank": 6,
+      "pdlay_raw_bbox_pdf": [
+        289.0727844238281,
+        400.7433166503906,
+        499.7912292480469,
+        611.9067993164062
+      ],
+      "label": "table",
+      "points": [
+        [
+          578.1455688476562,
+          801.4866333007812
+        ],
+        [
+          999.5824584960938,
+          1223.8135986328125
+        ]
+      ],
+      "group_id": 6,
+      "description": "{\"confidence\": 0.960513, \"reading_order\": 7, \"source_label\": \"content\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 6}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "C_Comparative_Politics_9th_Very_sm_PDFScanned__Ch_08_Pg.196_205_Comparative_Politics_9th_Scanned__6d37b1d0d9__page_0001.png",
+  "imageData": null,
+  "imageHeight": 1440,
+  "imageWidth": 1152,
+  "sample_id": "C_Comparative_Politics_9th_Very_sm_PDFScanned__Ch_08_Pg.196_205_Comparative_Politics_9th_Scanned__6d37b1d0d9",
+  "page_index": 1,
+  "vlm_source": "C:\\Users\\delevetta\\PDLay\\data\\vlm_chapter_excerpts_textbook\\C_Comparative_Politics_9th_Very_sm_PDFScanned__Ch_08_Pg.196_205_Comparative_Politics_9th_Scanned__6d37b1d0d9\\page_0001_vlm_prelayout.json",
+  "vlm_pass_kind": "prelayout"
+}

@@ -1,0 +1,223 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "number",
+      "points": [
+        [
+          75.341552734375,
+          72.20243072509766
+        ],
+        [
+          111.81551361083984,
+          90.28166961669922
+        ]
+      ],
+      "group_id": 1,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.73376, \"reading_order\": 2, \"source_label\": \"number\", \"vlm_label\": \"number\", \"vlm_reading_rank\": 1}",
+      "pdlay_source_label": "number",
+      "pdlay_reading_order": 2,
+      "pdlay_vlm_reading_rank": 1,
+      "pdlay_raw_bbox_pdf": [
+        37.6707763671875,
+        36.10121536254883,
+        55.90775680541992,
+        45.14083480834961
+      ]
+    },
+    {
+      "label": "header",
+      "points": [
+        [
+          218.3157958984375,
+          70.72651672363281
+        ],
+        [
+          768.6943969726562,
+          93.14305877685547
+        ]
+      ],
+      "group_id": 2,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.85795, \"reading_order\": 1, \"source_label\": \"header\", \"vlm_label\": \"header\", \"vlm_reading_rank\": 2}",
+      "pdlay_source_label": "header",
+      "pdlay_reading_order": 1,
+      "pdlay_vlm_reading_rank": 2,
+      "pdlay_raw_bbox_pdf": [
+        109.15789794921875,
+        35.363258361816406,
+        384.3471984863281,
+        46.571529388427734
+      ]
+    },
+    {
+      "label": "text",
+      "points": [
+        [
+          214.74749755859375,
+          142.71432495117188
+        ],
+        [
+          922.21923828125,
+          357.8029479980469
+        ]
+      ],
+      "group_id": 3010199,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.967895, \"reading_order\": 3, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 3}",
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 3,
+      "pdlay_vlm_reading_rank": 3,
+      "pdlay_raw_bbox_pdf": [
+        107.37374877929688,
+        71.35716247558594,
+        461.109619140625,
+        178.90147399902344
+      ]
+    },
+    {
+      "label": "text",
+      "points": [
+        [
+          215.415283203125,
+          358.7536926269531
+        ],
+        [
+          922.3822021484375,
+          501.97900390625
+        ]
+      ],
+      "group_id": 4,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.962862, \"reading_order\": 4, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 4}",
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 4,
+      "pdlay_vlm_reading_rank": 4,
+      "pdlay_raw_bbox_pdf": [
+        107.7076416015625,
+        179.37684631347656,
+        461.19110107421875,
+        250.989501953125
+      ]
+    },
+    {
+      "label": "text",
+      "points": [
+        [
+          215.2393798828125,
+          502.52899169921875
+        ],
+        [
+          921.7593994140625,
+          621.1265258789062
+        ]
+      ],
+      "group_id": 5,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.95883, \"reading_order\": 5, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 5}",
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 5,
+      "pdlay_vlm_reading_rank": 5,
+      "pdlay_raw_bbox_pdf": [
+        107.61968994140625,
+        251.26449584960938,
+        460.87969970703125,
+        310.5632629394531
+      ]
+    },
+    {
+      "label": "text",
+      "points": [
+        [
+          214.26806640625,
+          623.2584838867188
+        ],
+        [
+          922.5289306640625,
+          767.9909057617188
+        ]
+      ],
+      "group_id": 6,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.958988, \"reading_order\": 6, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 6}",
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 6,
+      "pdlay_vlm_reading_rank": 6,
+      "pdlay_raw_bbox_pdf": [
+        107.134033203125,
+        311.6292419433594,
+        461.26446533203125,
+        383.9954528808594
+      ]
+    },
+    {
+      "label": "figure_title",
+      "points": [
+        [
+          73.79391479492188,
+          813.3093872070312
+        ],
+        [
+          198.5527801513672,
+          957.5027465820312
+        ]
+      ],
+      "group_id": 7,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.919566, \"reading_order\": 8, \"source_label\": \"vision_footnote\", \"vlm_label\": \"figure_title\", \"vlm_reading_rank\": 7}",
+      "pdlay_source_label": "vision_footnote",
+      "pdlay_reading_order": 8,
+      "pdlay_vlm_reading_rank": 7,
+      "pdlay_raw_bbox_pdf": [
+        36.89695739746094,
+        406.6546936035156,
+        99.2763900756836,
+        478.7513732910156
+      ]
+    },
+    {
+      "label": "image",
+      "points": [
+        [
+          239.8701171875,
+          804.74267578125
+        ],
+        [
+          898.1978759765625,
+          1211.553466796875
+        ]
+      ],
+      "group_id": 8,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.949151, \"reading_order\": 7, \"source_label\": \"image\", \"vlm_label\": \"image\", \"vlm_reading_rank\": 8}",
+      "pdlay_source_label": "image",
+      "pdlay_reading_order": 7,
+      "pdlay_vlm_reading_rank": 8,
+      "pdlay_raw_bbox_pdf": [
+        119.93505859375,
+        402.371337890625,
+        449.09893798828125,
+        605.7767333984375
+      ]
+    }
+  ],
+  "imagePath": "M_Methods_in_Behavioral_Research_13_v_sm_PDF_Methonds_in_Behavioral_Rese__Ch_12_pg_259_269_Methods_in_Behavioral_Research_13_th__c11c3d98a9__page_0006.png",
+  "imageData": null,
+  "imageHeight": 1314,
+  "imageWidth": 1062,
+  "sample_id": "M_Methods_in_Behavioral_Research_13_v_sm_PDF_Methonds_in_Behavioral_Rese__Ch_12_pg_259_269_Methods_in_Behavioral_Research_13_th__c11c3d98a9",
+  "page_index": 6,
+  "vlm_source": "C:\\Users\\delevetta\\PDLay\\data\\vlm_chapter_excerpts_textbook_gemini_vertex\\M_Methods_in_Behavioral_Research_13_v_sm_PDF_Methonds_in_Behavioral_Rese__Ch_12_pg_259_269_Methods_in_Behavioral_Research_13_th__c11c3d98a9\\page_0006_vlm_prelayout.json",
+  "vlm_pass_kind": "continuation",
+  "vlm_continuation_source": "C:\\Users\\delevetta\\PDLay\\data\\annotation\\labeled_data\\M_Methods_in_Behavioral_Research_13_v_sm_PDF_Methonds_in_Behavioral_Rese__Ch_12_pg_259_269_Methods_in_Behavioral_Research_13_th__c11c3d98a9__page_0006.json"
+}

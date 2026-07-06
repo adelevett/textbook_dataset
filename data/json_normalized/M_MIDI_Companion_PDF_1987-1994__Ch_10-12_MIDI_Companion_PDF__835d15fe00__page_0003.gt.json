@@ -1,0 +1,282 @@
+{
+  "source_labelme": "vlm_layout_pipeline\\data\\annotation\\labelme_dataset\\M_MIDI_Companion_PDF_1987-1994__Ch_10-12_MIDI_Companion_PDF__835d15fe00__page_0003.json",
+  "image_path": "M_MIDI_Companion_PDF_1987-1994__Ch_10-12_MIDI_Companion_PDF__835d15fe00__page_0003.png",
+  "image_width": 1258,
+  "image_height": 1727,
+  "region_count": 9,
+  "regions": [
+    {
+      "reading_order": 1,
+      "base": 1,
+      "group": 0,
+      "label": "header",
+      "bbox": [
+        214.5949249267578,
+        66.49565124511719,
+        422.05676269531256,
+        90.56705474853516
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "header",
+          "bbox": [
+            214.5949249267578,
+            66.49565124511719,
+            422.05676269531256,
+            90.56705474853516
+          ],
+          "code": 1
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 2,
+      "base": 2,
+      "group": 0,
+      "label": "text",
+      "bbox": [
+        210.99414062500003,
+        122.84536743164062,
+        654.5064086914062,
+        401.2925720214844
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            210.99414062500003,
+            122.84536743164062,
+            654.5064086914062,
+            401.2925720214844
+          ],
+          "code": 2
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 3,
+      "base": 3,
+      "group": 1,
+      "label": "text",
+      "bbox": [
+        211.0582733154297,
+        123.16154479980467,
+        1133.5802001953125,
+        795.2949829101561
+      ],
+      "fragment_count": 2,
+      "fragments": [
+        {
+          "order": 1,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            211.0582733154297,
+            404.6458435058594,
+            658.6205444335938,
+            795.2949829101561
+          ],
+          "code": 30101
+        },
+        {
+          "order": 2,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            687.0888061523438,
+            123.16154479980467,
+            1133.5802001953125,
+            232.1255950927734
+          ],
+          "code": 30102
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 4,
+      "base": 5,
+      "group": 0,
+      "label": "text",
+      "bbox": [
+        686.3782958984375,
+        235.79821777343747,
+        1129.7135009765625,
+        458.9506530761719
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            686.3782958984375,
+            235.79821777343747,
+            1129.7135009765625,
+            458.9506530761719
+          ],
+          "code": 5
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 5,
+      "base": 6,
+      "group": 0,
+      "label": "paragraph_title",
+      "bbox": [
+        688.464111328125,
+        481.8025512695312,
+        873.532958984375,
+        509.77862548828125
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "paragraph_title",
+          "bbox": [
+            688.464111328125,
+            481.8025512695312,
+            873.532958984375,
+            509.77862548828125
+          ],
+          "code": 6
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 6,
+      "base": 7,
+      "group": 0,
+      "label": "text",
+      "bbox": [
+        685.5009155273438,
+        515.5121459960936,
+        1123.2082519531252,
+        768.3579711914062
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            685.5009155273438,
+            515.5121459960936,
+            1123.2082519531252,
+            768.3579711914062
+          ],
+          "code": 7
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 7,
+      "base": 8,
+      "group": 0,
+      "label": "image",
+      "bbox": [
+        242.49195861816406,
+        832.7066650390625,
+        1127.911865234375,
+        1414.389892578125
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "image",
+          "bbox": [
+            242.49195861816406,
+            832.7066650390625,
+            1127.911865234375,
+            1414.389892578125
+          ],
+          "code": 8
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 8,
+      "base": 9,
+      "group": 0,
+      "label": "figure_title",
+      "bbox": [
+        663.8162231445312,
+        1333.5535888671873,
+        1134.8310546875002,
+        1411.97216796875
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "figure_title",
+          "bbox": [
+            663.8162231445312,
+            1333.5535888671873,
+            1134.8310546875002,
+            1411.97216796875
+          ],
+          "code": 9
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 9,
+      "base": 10,
+      "group": 0,
+      "label": "number",
+      "bbox": [
+        658.171142578125,
+        1620.7160644531248,
+        688.0101928710938,
+        1641.6989746093748
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "number",
+          "bbox": [
+            658.171142578125,
+            1620.7160644531248,
+            688.0101928710938,
+            1641.6989746093748
+          ],
+          "code": 10
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    }
+  ]
+}

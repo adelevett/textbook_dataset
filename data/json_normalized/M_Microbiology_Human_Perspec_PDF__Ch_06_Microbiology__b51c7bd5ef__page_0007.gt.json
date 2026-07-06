@@ -1,0 +1,154 @@
+{
+  "source_labelme": "vlm_layout_pipeline\\data\\annotation\\labelme_dataset\\M_Microbiology_Human_Perspec_PDF__Ch_06_Microbiology__b51c7bd5ef__page_0007.json",
+  "image_path": "M_Microbiology_Human_Perspec_PDF__Ch_06_Microbiology__b51c7bd5ef__page_0007.png",
+  "image_width": 1293,
+  "image_height": 1560,
+  "region_count": 5,
+  "regions": [
+    {
+      "reading_order": 1,
+      "base": 1,
+      "group": 0,
+      "label": "number",
+      "bbox": [
+        68.0808792114258,
+        51.04100799560547,
+        102.16887664794923,
+        69.82166290283203
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "number",
+          "bbox": [
+            68.0808792114258,
+            51.04100799560547,
+            102.16887664794923,
+            69.82166290283203
+          ],
+          "code": 1
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 2,
+      "base": 2,
+      "group": 0,
+      "label": "header",
+      "bbox": [
+        139.1354675292969,
+        51.25168991088868,
+        480.73690795898443,
+        72.08706665039062
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "header",
+          "bbox": [
+            139.1354675292969,
+            51.25168991088868,
+            480.73690795898443,
+            72.08706665039062
+          ],
+          "code": 2
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 3,
+      "base": 3,
+      "group": 0,
+      "label": "figure_title",
+      "bbox": [
+        593.1077270507814,
+        93.87954711914064,
+        1176.9444580078125,
+        162.59585571289065
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "figure_title",
+          "bbox": [
+            593.1077270507814,
+            93.87954711914064,
+            1176.9444580078125,
+            162.59585571289065
+          ],
+          "code": 3
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 4,
+      "base": 4,
+      "group": 0,
+      "label": "aside_text",
+      "bbox": [
+        592.3060913085939,
+        168.24781799316406,
+        1176.3624267578125,
+        212.09324645996094
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "aside_text",
+          "bbox": [
+            592.3060913085939,
+            168.24781799316406,
+            1176.3624267578125,
+            212.09324645996094
+          ],
+          "code": 4
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 5,
+      "base": 5,
+      "group": 0,
+      "label": "image",
+      "bbox": [
+        51.1875,
+        95.62499999999999,
+        1193.8697509765625,
+        1486.267822265625
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "image",
+          "bbox": [
+            51.1875,
+            95.62499999999999,
+            1193.8697509765625,
+            1486.267822265625
+          ],
+          "code": 5
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    }
+  ]
+}

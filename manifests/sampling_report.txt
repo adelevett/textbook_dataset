@@ -1,0 +1,39 @@
+=== SAMPLING REPORT ===
+
+Input candidates (≥6 extract pages): 12726
+Unique books after deduplication:                       559
+Target per subject stratum:                             10
+Total selected chapters:                                150
+
+Subject distribution:
+    10 selected /   14 available   arts_music
+    10 selected /   23 available   biology
+    10 selected /   26 available   business
+    10 selected /   14 available   cs_technology
+    10 selected /   36 available   english_writing
+    10 selected /   17 available   health_wellness
+    10 selected /   27 available   history_polsci
+    10 selected /   49 available   mathematics
+    10 selected /   20 available   natural_science
+    10 selected /   16 available   nursing_health
+    10 selected /  221 available   other
+    10 selected /   39 available   psychology
+    10 selected /   13 available   social_work
+    10 selected /   11 available   sociology
+    10 selected /   33 available   vocational
+
+Format distribution in sample:
+   148  born_digital
+     2  scanned
+
+Extract page count in sample:
+  min=6  median=19  max=78
+
+Known limitations:
+  - Extracts cover middle two-thirds of each chapter file;
+    chapter-opening and closing pages are excluded.
+  - Subject labels are heuristic (keyword-based on directory names);
+    ~367 books classified as 'other' may warrant manual review.
+  - Deduplication is normalised-title-based; manual verification
+    recommended for the 'other' stratum.
+  - One chapter per book; within-book layout variance not captured.

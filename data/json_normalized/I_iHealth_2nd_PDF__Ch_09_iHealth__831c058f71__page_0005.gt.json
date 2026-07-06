@@ -1,0 +1,183 @@
+{
+  "source_labelme": "vlm_layout_pipeline\\data\\annotation\\labelme_dataset\\I_iHealth_2nd_PDF__Ch_09_iHealth__831c058f71__page_0005.json",
+  "image_path": "I_iHealth_2nd_PDF__Ch_09_iHealth__831c058f71__page_0005.png",
+  "image_width": 810,
+  "image_height": 1215,
+  "region_count": 6,
+  "regions": [
+    {
+      "reading_order": 1,
+      "base": 1,
+      "group": 0,
+      "label": "number",
+      "bbox": [
+        54.078330993652344,
+        102.76573181152344,
+        84.49701690673828,
+        120.5719223022461
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "number",
+          "bbox": [
+            54.078330993652344,
+            102.76573181152344,
+            84.49701690673828,
+            120.5719223022461
+          ],
+          "code": 1
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 2,
+      "base": 2,
+      "group": 0,
+      "label": "aside_text",
+      "bbox": [
+        60.46639633178711,
+        161.2044677734375,
+        77.89189147949219,
+        296.44659423828125
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "aside_text",
+          "bbox": [
+            60.46639633178711,
+            161.2044677734375,
+            77.89189147949219,
+            296.44659423828125
+          ],
+          "code": 2
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 3,
+      "base": 3,
+      "group": 0,
+      "label": "figure_title",
+      "bbox": [
+        130.0417022705078,
+        121.33057403564453,
+        216.26206970214844,
+        142.68325805664062
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "figure_title",
+          "bbox": [
+            130.0417022705078,
+            121.33057403564453,
+            216.26206970214844,
+            142.68325805664062
+          ],
+          "code": 3
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 4,
+      "base": 4,
+      "group": 0,
+      "label": "figure_title",
+      "bbox": [
+        238.78269958496094,
+        121.28023529052734,
+        440.2431640625,
+        142.9515380859375
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "figure_title",
+          "bbox": [
+            238.78269958496094,
+            121.28023529052734,
+            440.2431640625,
+            142.9515380859375
+          ],
+          "code": 4
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 5,
+      "base": 12,
+      "group": 0,
+      "label": "image",
+      "bbox": [
+        116.29032258064512,
+        159.1129032258064,
+        692.0967741935483,
+        860.7258064516129
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "image",
+          "bbox": [
+            116.29032258064512,
+            159.1129032258064,
+            692.0967741935483,
+            860.7258064516129
+          ],
+          "code": 12
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 6,
+      "base": 14,
+      "group": 0,
+      "label": "vision_footnote",
+      "bbox": [
+        118.78958129882812,
+        876.3681640625,
+        648.1604614257812,
+        915.0812377929688
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "vision_footnote",
+          "bbox": [
+            118.78958129882812,
+            876.3681640625,
+            648.1604614257812,
+            915.0812377929688
+          ],
+          "code": 14
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    }
+  ]
+}

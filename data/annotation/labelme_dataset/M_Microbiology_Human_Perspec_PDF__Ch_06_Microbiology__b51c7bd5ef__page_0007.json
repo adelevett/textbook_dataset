@@ -1,0 +1,151 @@
+{
+  "version": "6.3.1.dev19+g6035ac71d",
+  "flags": {},
+  "shapes": [
+    {
+      "pdlay_source_label": "number",
+      "pdlay_reading_order": 1,
+      "pdlay_vlm_reading_rank": 1,
+      "pdlay_raw_bbox_pdf": [
+        34.02987292705411,
+        25.505039349446694,
+        51.06858092464351,
+        34.88967655054652
+      ],
+      "label": "number",
+      "points": [
+        [
+          68.0808792114258,
+          51.04100799560547
+        ],
+        [
+          102.16887664794923,
+          69.82166290283203
+        ]
+      ],
+      "group_id": 1,
+      "description": "{\"confidence\": 0.683079, \"reading_order\": 1, \"source_label\": \"number\", \"vlm_label\": \"number\", \"vlm_reading_rank\": 1}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "header",
+      "pdlay_reading_order": 2,
+      "pdlay_vlm_reading_rank": 2,
+      "pdlay_raw_bbox_pdf": [
+        69.5461388646934,
+        25.610316473675464,
+        240.2938398957045,
+        36.021692041479625
+      ],
+      "label": "header",
+      "points": [
+        [
+          139.1354675292969,
+          51.25168991088868
+        ],
+        [
+          480.73690795898443,
+          72.08706665039062
+        ]
+      ],
+      "group_id": 2,
+      "description": "{\"confidence\": 0.84224, \"reading_order\": 2, \"source_label\": \"header\", \"vlm_label\": \"header\", \"vlm_reading_rank\": 2}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 3,
+      "pdlay_vlm_reading_rank": 3,
+      "pdlay_raw_bbox_pdf": [
+        296.46180862195257,
+        46.91132948604914,
+        588.2895581272804,
+        81.24866378758199
+      ],
+      "label": "figure_title",
+      "points": [
+        [
+          593.1077270507814,
+          93.87954711914064
+        ],
+        [
+          1176.9444580078125,
+          162.59585571289065
+        ]
+      ],
+      "group_id": 3,
+      "description": "{\"confidence\": 0.461073, \"reading_order\": 3, \"source_label\": \"text\", \"vlm_label\": \"figure_title\", \"vlm_reading_rank\": 3}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "vision_footnote",
+      "pdlay_reading_order": 5,
+      "pdlay_vlm_reading_rank": 4,
+      "pdlay_raw_bbox_pdf": [
+        296.06111517092194,
+        84.07293246919528,
+        587.998632838029,
+        105.98236220528682
+      ],
+      "label": "aside_text",
+      "points": [
+        [
+          592.3060913085939,
+          168.24781799316406
+        ],
+        [
+          1176.3624267578125,
+          212.09324645996094
+        ]
+      ],
+      "group_id": 4,
+      "description": "{\"confidence\": 0.62423, \"reading_order\": 5, \"source_label\": \"vision_footnote\", \"vlm_label\": \"aside_text\", \"vlm_reading_rank\": 4}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "image",
+      "pdlay_reading_order": 4,
+      "pdlay_vlm_reading_rank": 5,
+      "pdlay_raw_bbox_pdf": [
+        28.70975517228315,
+        58.728314496576786,
+        596.7495776753691,
+        742.6835946101409
+      ],
+      "label": "image",
+      "points": [
+        [
+          51.1875,
+          95.62499999999999
+        ],
+        [
+          1193.8697509765625,
+          1486.267822265625
+        ]
+      ],
+      "group_id": 5,
+      "description": "{\"confidence\": 0.872769, \"reading_order\": 4, \"source_label\": \"image\", \"vlm_label\": \"image\", \"vlm_reading_rank\": 5}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "M_Microbiology_Human_Perspec_PDF__Ch_06_Microbiology__b51c7bd5ef__page_0007.png",
+  "imageData": null,
+  "imageHeight": 1560,
+  "imageWidth": 1293,
+  "sample_id": "M_Microbiology_Human_Perspec_PDF__Ch_06_Microbiology__b51c7bd5ef",
+  "page_index": 7,
+  "vlm_source": "C:\\Users\\delevetta\\PDLay\\data\\vlm_chapter_excerpts_textbook_gemini_vertex\\M_Microbiology_Human_Perspec_PDF__Ch_06_Microbiology__b51c7bd5ef\\page_0007_vlm_prelayout.json",
+  "vlm_pass_kind": "continuation_passthrough",
+  "vlm_continuation_reason": "no_body_text",
+  "vlm_continuation_source": "C:\\Users\\delevetta\\PDLay\\data\\annotation\\labeled_data\\M_Microbiology_Human_Perspec_PDF__Ch_06_Microbiology__b51c7bd5ef__page_0007.json"
+}

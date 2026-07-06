@@ -1,0 +1,183 @@
+{
+  "source_labelme": "vlm_layout_pipeline\\data\\annotation\\labelme_dataset\\M_Microbiology_Human_Perspec_PDF__Ch_06_Microbiology__b51c7bd5ef__page_0000.json",
+  "image_path": "M_Microbiology_Human_Perspec_PDF__Ch_06_Microbiology__b51c7bd5ef__page_0000.png",
+  "image_width": 1293,
+  "image_height": 1560,
+  "region_count": 6,
+  "regions": [
+    {
+      "reading_order": 1,
+      "base": 1,
+      "group": 0,
+      "label": "header",
+      "bbox": [
+        834.6212768554689,
+        51.628509521484375,
+        1153.8587646484377,
+        72.01036071777345
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "header",
+          "bbox": [
+            834.6212768554689,
+            51.628509521484375,
+            1153.8587646484377,
+            72.01036071777345
+          ],
+          "code": 1
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 2,
+      "base": 2,
+      "group": 0,
+      "label": "number",
+      "bbox": [
+        1190.0640869140627,
+        50.93136215209962,
+        1224.40087890625,
+        70.2810745239258
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "number",
+          "bbox": [
+            1190.0640869140627,
+            50.93136215209962,
+            1224.40087890625,
+            70.2810745239258
+          ],
+          "code": 2
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 3,
+      "base": 3,
+      "group": 0,
+      "label": "image",
+      "bbox": [
+        102.75,
+        98.74999999999999,
+        1199.625,
+        1455.0
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "image",
+          "bbox": [
+            102.75,
+            98.74999999999999,
+            1199.625,
+            1455.0
+          ],
+          "code": 3
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 4,
+      "base": 4,
+      "group": 0,
+      "label": "figure_title",
+      "bbox": [
+        110.50229644775392,
+        1290.6152343750002,
+        830.4730834960939,
+        1454.5093994140625
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "figure_title",
+          "bbox": [
+            110.50229644775392,
+            1290.6152343750002,
+            830.4730834960939,
+            1454.5093994140625
+          ],
+          "code": 4
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 5,
+      "base": 6,
+      "group": 0,
+      "label": "inline_formula",
+      "bbox": [
+        115.77725219726564,
+        1412.40380859375,
+        134.92242431640628,
+        1431.3266601562502
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "inline_formula",
+          "bbox": [
+            115.77725219726564,
+            1412.40380859375,
+            134.92242431640628,
+            1431.3266601562502
+          ],
+          "code": 6
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 6,
+      "base": 7,
+      "group": 0,
+      "label": "aside_text",
+      "bbox": [
+        118.49294281005861,
+        1460.710693359375,
+        612.4918823242188,
+        1482.2054443359375
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "aside_text",
+          "bbox": [
+            118.49294281005861,
+            1460.710693359375,
+            612.4918823242188,
+            1482.2054443359375
+          ],
+          "code": 7
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    }
+  ]
+}

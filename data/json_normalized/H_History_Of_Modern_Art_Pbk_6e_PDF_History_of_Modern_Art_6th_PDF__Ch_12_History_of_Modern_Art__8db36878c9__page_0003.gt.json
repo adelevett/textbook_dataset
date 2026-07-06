@@ -1,0 +1,253 @@
+{
+  "source_labelme": "vlm_layout_pipeline\\data\\annotation\\labelme_dataset\\H_History_Of_Modern_Art_Pbk_6e_PDF_History_of_Modern_Art_6th_PDF__Ch_12_History_of_Modern_Art__8db36878c9__page_0003.json",
+  "image_path": "H_History_Of_Modern_Art_Pbk_6e_PDF_History_of_Modern_Art_6th_PDF__Ch_12_History_of_Modern_Art__8db36878c9__page_0003.png",
+  "image_width": 1245,
+  "image_height": 1653,
+  "region_count": 8,
+  "regions": [
+    {
+      "reading_order": 1,
+      "base": 1,
+      "group": 0,
+      "label": "text",
+      "bbox": [
+        106.42509460449217,
+        90.56061553955078,
+        604.25341796875,
+        611.2149047851562
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            106.42509460449217,
+            90.56061553955078,
+            604.25341796875,
+            611.2149047851562
+          ],
+          "code": 1
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 2,
+      "base": 2,
+      "group": 0,
+      "label": "paragraph_title",
+      "bbox": [
+        107.07654571533202,
+        633.6889038085938,
+        507.62130737304676,
+        660.2699584960938
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "paragraph_title",
+          "bbox": [
+            107.07654571533202,
+            633.6889038085938,
+            507.62130737304676,
+            660.2699584960938
+          ],
+          "code": 2
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 3,
+      "base": 3,
+      "group": 1,
+      "label": "text",
+      "bbox": [
+        106.9261016845703,
+        91.03209686279297,
+        1129.2080078125,
+        792.8290405273438
+      ],
+      "fragment_count": 2,
+      "fragments": [
+        {
+          "order": 1,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            106.9261016845703,
+            662.8184814453125,
+            604.7321777343749,
+            792.8290405273438
+          ],
+          "code": 30101
+        },
+        {
+          "order": 2,
+          "eop": 0,
+          "label": "text",
+          "bbox": [
+            630.5785522460936,
+            91.03209686279297,
+            1129.2080078125,
+            479.2379455566406
+          ],
+          "code": 30102
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 4,
+      "base": 5,
+      "group": 1,
+      "label": "text",
+      "bbox": [
+        629.9791259765625,
+        480.80862426757807,
+        1130.1413574218748,
+        793.786865234375
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 1,
+          "eop": 98,
+          "label": "text",
+          "bbox": [
+            629.9791259765625,
+            480.80862426757807,
+            1130.1413574218748,
+            793.786865234375
+          ],
+          "code": 5010198
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": true
+    },
+    {
+      "reading_order": 5,
+      "base": 6,
+      "group": 0,
+      "label": "image",
+      "bbox": [
+        273.47183227539057,
+        819.8281860351562,
+        886.8474121093749,
+        1534.755859375
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "image",
+          "bbox": [
+            273.47183227539057,
+            819.8281860351562,
+            886.8474121093749,
+            1534.755859375
+          ],
+          "code": 6
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 6,
+      "base": 7,
+      "group": 0,
+      "label": "figure_title",
+      "bbox": [
+        918.4810180664061,
+        1412.9088134765625,
+        1118.9316406249998,
+        1545.2000732421875
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "figure_title",
+          "bbox": [
+            918.4810180664061,
+            1412.9088134765625,
+            1118.9316406249998,
+            1545.2000732421875
+          ],
+          "code": 7
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 7,
+      "base": 8,
+      "group": 0,
+      "label": "footer",
+      "bbox": [
+        720.4993896484374,
+        1582.087890625,
+        1121.3260498046875,
+        1601.90283203125
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "footer",
+          "bbox": [
+            720.4993896484374,
+            1582.087890625,
+            1121.3260498046875,
+            1601.90283203125
+          ],
+          "code": 8
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 8,
+      "base": 9,
+      "group": 0,
+      "label": "number",
+      "bbox": [
+        1137.0913085937498,
+        1581.78759765625,
+        1177.4962158203123,
+        1602.5137939453125
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "number",
+          "bbox": [
+            1137.0913085937498,
+            1581.78759765625,
+            1177.4962158203123,
+            1602.5137939453125
+          ],
+          "code": 9
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    }
+  ]
+}

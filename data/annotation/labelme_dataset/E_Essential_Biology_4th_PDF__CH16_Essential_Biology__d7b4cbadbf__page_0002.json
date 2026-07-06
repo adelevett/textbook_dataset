@@ -1,0 +1,223 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "header",
+      "points": [
+        [
+          110.08473205566406,
+          25.199081420898438
+        ],
+        [
+          645.3534545898438,
+          48.95769119262695
+        ]
+      ],
+      "group_id": 1,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.572209, \"reading_order\": 2, \"source_label\": \"header\", \"vlm_label\": \"header\", \"vlm_reading_rank\": 1}",
+      "pdlay_source_label": "header",
+      "pdlay_reading_order": 2,
+      "pdlay_vlm_reading_rank": 1,
+      "pdlay_raw_bbox_pdf": [
+        55.04236602783203,
+        12.599540710449219,
+        322.6767272949219,
+        24.478845596313477
+      ]
+    },
+    {
+      "label": "header",
+      "points": [
+        [
+          1294.7333984375,
+          172.20533752441406
+        ],
+        [
+          1444.0419921875,
+          200.48605346679688
+        ]
+      ],
+      "group_id": 2,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.31666, \"reading_order\": 4, \"source_label\": \"header\", \"vlm_label\": \"header\", \"vlm_reading_rank\": 2}",
+      "pdlay_source_label": "header",
+      "pdlay_reading_order": 4,
+      "pdlay_vlm_reading_rank": 2,
+      "pdlay_raw_bbox_pdf": [
+        647.36669921875,
+        86.10266876220703,
+        722.02099609375,
+        100.24302673339844
+      ]
+    },
+    {
+      "label": "figure_title",
+      "points": [
+        [
+          194.07907104492188,
+          176.1155242919922
+        ],
+        [
+          555.689697265625,
+          204.6888427734375
+        ]
+      ],
+      "group_id": 3,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.714244, \"reading_order\": 5, \"source_label\": \"figure_title\", \"vlm_label\": \"figure_title\", \"vlm_reading_rank\": 3}",
+      "pdlay_source_label": "figure_title",
+      "pdlay_reading_order": 5,
+      "pdlay_vlm_reading_rank": 3,
+      "pdlay_raw_bbox_pdf": [
+        97.03953552246094,
+        88.0577621459961,
+        277.8448486328125,
+        102.34442138671875
+      ]
+    },
+    {
+      "label": "image",
+      "points": [
+        [
+          210.3062744140625,
+          229.3704071044922
+        ],
+        [
+          1172.9808349609375,
+          1226.117919921875
+        ]
+      ],
+      "group_id": 4,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.919469, \"reading_order\": 6, \"source_label\": \"image\", \"vlm_label\": \"image\", \"vlm_reading_rank\": 4}",
+      "pdlay_source_label": "image",
+      "pdlay_reading_order": 6,
+      "pdlay_vlm_reading_rank": 4,
+      "pdlay_raw_bbox_pdf": [
+        105.15313720703125,
+        114.6852035522461,
+        586.4904174804688,
+        613.0589599609375
+      ]
+    },
+    {
+      "label": "text",
+      "points": [
+        [
+          191.59132385253906,
+          1291.6015625
+        ],
+        [
+          678.6249389648438,
+          1558.156494140625
+        ]
+      ],
+      "group_id": 50101,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.534071, \"reading_order\": 8, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 5}",
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 8,
+      "pdlay_vlm_reading_rank": 5,
+      "pdlay_raw_bbox_pdf": [
+        95.79566192626953,
+        645.80078125,
+        339.3124694824219,
+        779.0782470703125
+      ]
+    },
+    {
+      "label": "text",
+      "points": [
+        [
+          702.634521484375,
+          1291.5623779296875
+        ],
+        [
+          1188.690185546875,
+          1558.6927490234375
+        ]
+      ],
+      "group_id": 50102,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.950972, \"reading_order\": 7, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 6}",
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 7,
+      "pdlay_vlm_reading_rank": 6,
+      "pdlay_raw_bbox_pdf": [
+        351.3172607421875,
+        645.7811889648438,
+        594.3450927734375,
+        779.3463745117188
+      ]
+    },
+    {
+      "label": "number",
+      "points": [
+        [
+          1379.870849609375,
+          1591.9017333984375
+        ],
+        [
+          1442.614501953125,
+          1628.94970703125
+        ]
+      ],
+      "group_id": 7,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.717712, \"reading_order\": 9, \"source_label\": \"number\", \"vlm_label\": \"number\", \"vlm_reading_rank\": 7}",
+      "pdlay_source_label": "number",
+      "pdlay_reading_order": 9,
+      "pdlay_vlm_reading_rank": 7,
+      "pdlay_raw_bbox_pdf": [
+        689.9354248046875,
+        795.9508666992188,
+        721.3072509765625,
+        814.474853515625
+      ]
+    },
+    {
+      "label": "footer",
+      "points": [
+        [
+          1028.586181640625,
+          1698.215576171875
+        ],
+        [
+          1146.5264892578125,
+          1716.227294921875
+        ]
+      ],
+      "group_id": 8,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.451664, \"reading_order\": 10, \"source_label\": \"footer\", \"vlm_label\": \"footer\", \"vlm_reading_rank\": 8}",
+      "pdlay_source_label": "footer",
+      "pdlay_reading_order": 10,
+      "pdlay_vlm_reading_rank": 8,
+      "pdlay_raw_bbox_pdf": [
+        514.2930908203125,
+        849.1077880859375,
+        573.2632446289062,
+        858.1136474609375
+      ]
+    }
+  ],
+  "imagePath": "E_Essential_Biology_4th_PDF__CH16_Essential_Biology__d7b4cbadbf__page_0002.png",
+  "imageData": null,
+  "imageHeight": 1782,
+  "imageWidth": 1602,
+  "sample_id": "E_Essential_Biology_4th_PDF__CH16_Essential_Biology__d7b4cbadbf",
+  "page_index": 2,
+  "vlm_source": "C:\\Users\\delevetta\\PDLay\\data\\vlm_chapter_excerpts_textbook_gemini_vertex\\E_Essential_Biology_4th_PDF__CH16_Essential_Biology__d7b4cbadbf\\page_0002_vlm_prelayout.json",
+  "vlm_pass_kind": "continuation",
+  "vlm_continuation_source": "C:\\Users\\delevetta\\PDLay\\data\\annotation\\labeled_data\\E_Essential_Biology_4th_PDF__CH16_Essential_Biology__d7b4cbadbf__page_0002.json"
+}

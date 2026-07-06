@@ -1,0 +1,154 @@
+{
+  "source_labelme": "vlm_layout_pipeline\\data\\annotation\\labelme_dataset\\C_Comparative_Politics_9th_Very_sm_PDFScanned__Ch_08_Pg.196_205_Comparative_Politics_9th_Scanned__6d37b1d0d9__page_0001.json",
+  "image_path": "C_Comparative_Politics_9th_Very_sm_PDFScanned__Ch_08_Pg.196_205_Comparative_Politics_9th_Scanned__6d37b1d0d9__page_0001.png",
+  "image_width": 1152,
+  "image_height": 1440,
+  "region_count": 5,
+  "regions": [
+    {
+      "reading_order": 1,
+      "base": 1,
+      "group": 0,
+      "label": "image",
+      "bbox": [
+        0.0,
+        104.73197937011719,
+        1150.9940185546875,
+        623.0640869140625
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "image",
+          "bbox": [
+            0.0,
+            104.73197937011719,
+            1150.9940185546875,
+            623.0640869140625
+          ],
+          "code": 1
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 2,
+      "base": 2,
+      "group": 0,
+      "label": "paragraph_title",
+      "bbox": [
+        79.98167419433594,
+        636.2605590820312,
+        437.35455322265625,
+        662.017333984375
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "paragraph_title",
+          "bbox": [
+            79.98167419433594,
+            636.2605590820312,
+            437.35455322265625,
+            662.017333984375
+          ],
+          "code": 2
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 3,
+      "base": 4,
+      "group": 0,
+      "label": "table",
+      "bbox": [
+        78.85714285714289,
+        665.7142857142857,
+        486.20477294921875,
+        1002.68896484375
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "table",
+          "bbox": [
+            78.85714285714289,
+            665.7142857142857,
+            486.20477294921875,
+            1002.68896484375
+          ],
+          "code": 4
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 4,
+      "base": 5,
+      "group": 0,
+      "label": "paragraph_title",
+      "bbox": [
+        556.17431640625,
+        745.6882934570312,
+        801.2076416015625,
+        774.6521606445312
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "paragraph_title",
+          "bbox": [
+            556.17431640625,
+            745.6882934570312,
+            801.2076416015625,
+            774.6521606445312
+          ],
+          "code": 5
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    },
+    {
+      "reading_order": 5,
+      "base": 6,
+      "group": 0,
+      "label": "table",
+      "bbox": [
+        578.1455688476562,
+        801.4866333007812,
+        999.5824584960938,
+        1223.8135986328125
+      ],
+      "fragment_count": 1,
+      "fragments": [
+        {
+          "order": 0,
+          "eop": 0,
+          "label": "table",
+          "bbox": [
+            578.1455688476562,
+            801.4866333007812,
+            999.5824584960938,
+            1223.8135986328125
+          ],
+          "code": 6
+        }
+      ],
+      "continued_from_prev_page": false,
+      "continues_to_next_page": false
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "version": "6.3.1.dev19+g6035ac71d",
+  "flags": {},
+  "shapes": [
+    {
+      "pdlay_source_label": "header",
+      "pdlay_reading_order": 2,
+      "pdlay_vlm_reading_rank": 1,
+      "pdlay_raw_bbox_pdf": [
+        391.46429443359375,
+        40.71492004394531,
+        571.2208862304688,
+        51.73640823364258
+      ],
+      "label": "header",
+      "points": [
+        [
+          782.9285888671875,
+          81.42984008789062
+        ],
+        [
+          1142.4417724609375,
+          103.47281646728516
+        ]
+      ],
+      "group_id": 1,
+      "description": "{\"confidence\": 0.849363, \"reading_order\": 2, \"source_label\": \"header\", \"vlm_label\": \"header\", \"vlm_reading_rank\": 1}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "number",
+      "pdlay_reading_order": 1,
+      "pdlay_vlm_reading_rank": 2,
+      "pdlay_raw_bbox_pdf": [
+        600.3192749023438,
+        40.53666687011719,
+        619.1701049804688,
+        51.29376983642578
+      ],
+      "label": "number",
+      "points": [
+        [
+          1200.6385498046875,
+          81.07333374023438
+        ],
+        [
+          1238.3402099609375,
+          102.58753967285156
+        ]
+      ],
+      "group_id": 2,
+      "description": "{\"confidence\": 0.759963, \"reading_order\": 1, \"source_label\": \"number\", \"vlm_label\": \"number\", \"vlm_reading_rank\": 2}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "image",
+      "pdlay_reading_order": 3,
+      "pdlay_vlm_reading_rank": 3,
+      "pdlay_raw_bbox_pdf": [
+        65.80438995361328,
+        71.71430969238281,
+        329.506591796875,
+        278.9293518066406
+      ],
+      "label": "image",
+      "points": [
+        [
+          131.60877990722656,
+          143.42861938476562
+        ],
+        [
+          1236.888888888889,
+          590.2380952380952
+        ]
+      ],
+      "group_id": 3,
+      "description": "{\"confidence\": 0.974606, \"reading_order\": 3, \"source_label\": \"image\", \"vlm_label\": \"image\", \"vlm_reading_rank\": 3}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "figure_title",
+      "pdlay_reading_order": 7,
+      "pdlay_vlm_reading_rank": 7,
+      "pdlay_raw_bbox_pdf": [
+        64.21955108642578,
+        300.34649658203125,
+        133.89505004882812,
+        312.17138671875
+      ],
+      "label": "figure_title",
+      "points": [
+        [
+          128.43910217285156,
+          600.6929931640625
+        ],
+        [
+          267.79010009765625,
+          624.3427734375
+        ]
+      ],
+      "group_id": 7,
+      "description": "{\"confidence\": 0.461876, \"reading_order\": 7, \"source_label\": \"figure_title\", \"vlm_label\": \"figure_title\", \"vlm_reading_rank\": 7}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "figure_title",
+      "pdlay_reading_order": 8,
+      "pdlay_vlm_reading_rank": 8,
+      "pdlay_raw_bbox_pdf": [
+        64.29814910888672,
+        314.3800354003906,
+        346.3199768066406,
+        326.26837158203125
+      ],
+      "label": "figure_title",
+      "points": [
+        [
+          128.59629821777344,
+          628.7600708007812
+        ],
+        [
+          692.6399536132812,
+          652.5367431640625
+        ]
+      ],
+      "group_id": 8,
+      "description": "{\"confidence\": 0.476777, \"reading_order\": 8, \"source_label\": \"figure_title\", \"vlm_label\": \"figure_title\", \"vlm_reading_rank\": 8}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 11,
+      "pdlay_vlm_reading_rank": 9,
+      "pdlay_raw_bbox_pdf": [
+        63.01418685913086,
+        370.6835021972656,
+        331.6709289550781,
+        406.04827880859375
+      ],
+      "label": "text",
+      "points": [
+        [
+          126.02837371826172,
+          741.3670043945312
+        ],
+        [
+          663.3418579101562,
+          812.0965576171875
+        ]
+      ],
+      "group_id": 9010199,
+      "description": "{\"confidence\": 0.92684, \"reading_order\": 11, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 9}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 12,
+      "pdlay_vlm_reading_rank": 10,
+      "pdlay_raw_bbox_pdf": [
+        62.756874084472656,
+        406.7518310546875,
+        332.3688659667969,
+        490.9306945800781
+      ],
+      "label": "text",
+      "points": [
+        [
+          125.51374816894531,
+          813.503662109375
+        ],
+        [
+          664.7377319335938,
+          981.8613891601562
+        ]
+      ],
+      "group_id": 10,
+      "description": "{\"confidence\": 0.959531, \"reading_order\": 12, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 10}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 13,
+      "pdlay_vlm_reading_rank": 11,
+      "pdlay_raw_bbox_pdf": [
+        62.78318786621094,
+        490.6453552246094,
+        332.0276794433594,
+        610.2970581054688
+      ],
+      "label": "text",
+      "points": [
+        [
+          125.56637573242188,
+          981.2907104492188
+        ],
+        [
+          664.0553588867188,
+          1220.5941162109375
+        ]
+      ],
+      "group_id": 11,
+      "description": "{\"confidence\": 0.965171, \"reading_order\": 13, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 11}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 14,
+      "pdlay_vlm_reading_rank": 12,
+      "pdlay_raw_bbox_pdf": [
+        62.71318054199219,
+        610.4428100585938,
+        331.8448181152344,
+        682.4081420898438
+      ],
+      "label": "text",
+      "points": [
+        [
+          125.42636108398438,
+          1220.8856201171875
+        ],
+        [
+          663.6896362304688,
+          1364.8162841796875
+        ]
+      ],
+      "group_id": 12,
+      "description": "{\"confidence\": 0.95724, \"reading_order\": 14, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 12}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 17,
+      "pdlay_vlm_reading_rank": 13,
+      "pdlay_raw_bbox_pdf": [
+        62.77665710449219,
+        682.7676391601562,
+        332.2683410644531,
+        743.624267578125
+      ],
+      "label": "text",
+      "points": [
+        [
+          125.55331420898438,
+          1365.5352783203125
+        ],
+        [
+          664.5366821289062,
+          1487.24853515625
+        ]
+      ],
+      "group_id": 13,
+      "description": "{\"confidence\": 0.953356, \"reading_order\": 17, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 13}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "image",
+      "pdlay_reading_order": 10,
+      "pdlay_vlm_reading_rank": 14,
+      "pdlay_raw_bbox_pdf": [
+        351.9591064453125,
+        364.374267578125,
+        615.5698852539062,
+        670.2113037109375
+      ],
+      "label": "image",
+      "points": [
+        [
+          703.918212890625,
+          728.74853515625
+        ],
+        [
+          1231.1397705078125,
+          1340.422607421875
+        ]
+      ],
+      "group_id": 14,
+      "description": "{\"confidence\": 0.694728, \"reading_order\": 10, \"source_label\": \"image\", \"vlm_label\": \"image\", \"vlm_reading_rank\": 14}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "paragraph_title",
+      "pdlay_reading_order": 16,
+      "pdlay_vlm_reading_rank": 16,
+      "pdlay_raw_bbox_pdf": [
+        351.63189697265625,
+        676.9248657226562,
+        422.06402587890625,
+        688.4838256835938
+      ],
+      "label": "figure_title",
+      "points": [
+        [
+          703.2637939453125,
+          1353.8497314453125
+        ],
+        [
+          844.1280517578125,
+          1376.9676513671875
+        ]
+      ],
+      "group_id": 16,
+      "description": "{\"confidence\": 0.622147, \"reading_order\": 16, \"source_label\": \"paragraph_title\", \"vlm_label\": \"figure_title\", \"vlm_reading_rank\": 16}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 18,
+      "pdlay_vlm_reading_rank": 17,
+      "pdlay_raw_bbox_pdf": [
+        350.9062805175781,
+        690.882080078125,
+        619.9450073242188,
+        742.4065551757812
+      ],
+      "label": "figure_title",
+      "points": [
+        [
+          701.8125610351562,
+          1381.76416015625
+        ],
+        [
+          1239.8900146484375,
+          1484.8131103515625
+        ]
+      ],
+      "group_id": 17,
+      "description": "{\"confidence\": 0.640195, \"reading_order\": 18, \"source_label\": \"text\", \"vlm_label\": \"figure_title\", \"vlm_reading_rank\": 17}",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "Z_Zoology_8th_PDF__ch09_Zoology__08c14df2d3__page_0009.png",
+  "imageData": null,
+  "imageHeight": 1590,
+  "imageWidth": 1296,
+  "sample_id": "Z_Zoology_8th_PDF__ch09_Zoology__08c14df2d3",
+  "page_index": 9,
+  "vlm_source": "C:\\Users\\delevetta\\PDLay\\data\\vlm_chapter_excerpts_textbook_gemini_vertex\\Z_Zoology_8th_PDF__ch09_Zoology__08c14df2d3\\page_0009_vlm_prelayout.json",
+  "vlm_pass_kind": "continuation",
+  "vlm_continuation_source": "C:\\Users\\delevetta\\PDLay\\data\\annotation\\labeled_data\\Z_Zoology_8th_PDF__ch09_Zoology__08c14df2d3__page_0009.json"
+}

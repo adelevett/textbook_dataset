@@ -1,0 +1,27 @@
+# Minimal dependency set for this isolated pipeline slice, derived from the
+# actual imports in the scripts/ and root-level modules here (not guessed).
+# See the main repo's top-level requirements.txt if you need the full
+# experiment surface (paddleocr/paddlex, Modal, evaluation tooling, etc.) --
+# none of that is needed to run the six scripts in this folder.
+
+# ── PDF processing ────────────────────────────────────────────────────────────
+PyMuPDF
+
+# ── Image processing ──────────────────────────────────────────────────────────
+Pillow
+
+# ── PPDocLayout-v3 layout model (auto-downloads from Hugging Face Hub) ───────
+# Install the torch build matching your CUDA toolkit BEFORE installing the rest,
+# e.g.: pip install torch --index-url https://download.pytorch.org/whl/cu124
+torch
+transformers
+
+# ── VLM providers (OpenRouter chat-completions client, Vertex AI ADC auth) ───
+openai
+google-auth
+
+# ── Text extraction (export_markdown.py default engine, uses ADC) ───────────
+google-cloud-vision
+
+# ── Infrastructure ────────────────────────────────────────────────────────────
+python-dotenv

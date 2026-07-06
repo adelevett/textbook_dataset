@@ -1,0 +1,146 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "number",
+      "points": [
+        [
+          83.5625228881836,
+          52.80341720581055
+        ],
+        [
+          124.43171691894531,
+          75.21769714355469
+        ]
+      ],
+      "group_id": 1,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.721832, \"reading_order\": 2, \"source_label\": \"number\", \"vlm_label\": \"number\", \"vlm_reading_rank\": 1}",
+      "pdlay_source_label": "number",
+      "pdlay_reading_order": 2,
+      "pdlay_vlm_reading_rank": 1,
+      "pdlay_raw_bbox_pdf": [
+        41.7812614440918,
+        26.401708602905273,
+        62.215858459472656,
+        37.608848571777344
+      ]
+    },
+    {
+      "label": "header",
+      "points": [
+        [
+          206.9939727783203,
+          51.9940299987793
+        ],
+        [
+          536.7979125976562,
+          77.78988647460938
+        ]
+      ],
+      "group_id": 2,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.875316, \"reading_order\": 1, \"source_label\": \"header\", \"vlm_label\": \"header\", \"vlm_reading_rank\": 2}",
+      "pdlay_source_label": "header",
+      "pdlay_reading_order": 1,
+      "pdlay_vlm_reading_rank": 2,
+      "pdlay_raw_bbox_pdf": [
+        103.49698638916016,
+        25.99701499938965,
+        268.3989562988281,
+        38.89494323730469
+      ]
+    },
+    {
+      "label": "paragraph_title",
+      "points": [
+        [
+          92.87535858154297,
+          121.93797302246094
+        ],
+        [
+          207.3626251220703,
+          146.0979461669922
+        ]
+      ],
+      "group_id": 3,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.627189, \"reading_order\": 3, \"source_label\": \"paragraph_title\", \"vlm_label\": \"paragraph_title\", \"vlm_reading_rank\": 3}",
+      "pdlay_source_label": "paragraph_title",
+      "pdlay_reading_order": 3,
+      "pdlay_vlm_reading_rank": 3,
+      "pdlay_raw_bbox_pdf": [
+        46.437679290771484,
+        60.96898651123047,
+        103.68131256103516,
+        73.0489730834961
+      ]
+    },
+    {
+      "label": "figure_title",
+      "points": [
+        [
+          93.66310119628906,
+          152.8515167236328
+        ],
+        [
+          524.2671508789062,
+          176.91029357910156
+        ]
+      ],
+      "group_id": 4,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.479416, \"reading_order\": 4, \"source_label\": \"paragraph_title\", \"vlm_label\": \"figure_title\", \"vlm_reading_rank\": 4}",
+      "pdlay_source_label": "paragraph_title",
+      "pdlay_reading_order": 4,
+      "pdlay_vlm_reading_rank": 4,
+      "pdlay_raw_bbox_pdf": [
+        46.83155059814453,
+        76.4257583618164,
+        262.1335754394531,
+        88.45514678955078
+      ]
+    },
+    {
+      "label": "table",
+      "points": [
+        [
+          87.75110626220703,
+          184.7813720703125
+        ],
+        [
+          1124.8994140625,
+          1389.7154541015625
+        ]
+      ],
+      "group_id": 5,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.977893, \"reading_order\": 6, \"source_label\": \"table\", \"vlm_label\": \"table\", \"vlm_reading_rank\": 5}",
+      "pdlay_source_label": "table",
+      "pdlay_reading_order": 6,
+      "pdlay_vlm_reading_rank": 5,
+      "pdlay_raw_bbox_pdf": [
+        43.875553131103516,
+        92.39068603515625,
+        562.44970703125,
+        694.8577270507812
+      ]
+    }
+  ],
+  "imagePath": "P_Pharmacology_and_Nursing_Process_7th_PDF_Nursing_615_sum_2014_PDF__Ch_10_Pharmacology_Nursing__a6bb7d82e0__page_0005.png",
+  "imageData": null,
+  "imageHeight": 1566,
+  "imageWidth": 1224,
+  "sample_id": "P_Pharmacology_and_Nursing_Process_7th_PDF_Nursing_615_sum_2014_PDF__Ch_10_Pharmacology_Nursing__a6bb7d82e0",
+  "page_index": 5,
+  "vlm_source": "C:\\Users\\delevetta\\PDLay\\data\\vlm_chapter_excerpts_textbook_gemini_vertex\\P_Pharmacology_and_Nursing_Process_7th_PDF_Nursing_615_sum_2014_PDF__Ch_10_Pharmacology_Nursing__a6bb7d82e0\\page_0005_vlm_prelayout.json",
+  "vlm_pass_kind": "continuation_passthrough",
+  "vlm_continuation_reason": "no_body_text",
+  "vlm_continuation_source": "C:\\Users\\delevetta\\PDLay\\data\\annotation\\labeled_data\\P_Pharmacology_and_Nursing_Process_7th_PDF_Nursing_615_sum_2014_PDF__Ch_10_Pharmacology_Nursing__a6bb7d82e0__page_0005.json"
+}

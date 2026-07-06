@@ -1,0 +1,197 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "header",
+      "points": [
+        [
+          678.4552612304688,
+          70.92485046386719
+        ],
+        [
+          842.1312866210938,
+          93.27542877197266
+        ]
+      ],
+      "group_id": 1,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.858553, \"reading_order\": 1, \"source_label\": \"header\", \"vlm_label\": \"header\", \"vlm_reading_rank\": 1}",
+      "pdlay_source_label": "header",
+      "pdlay_reading_order": 1,
+      "pdlay_vlm_reading_rank": 1,
+      "pdlay_raw_bbox_pdf": [
+        339.2276306152344,
+        35.462425231933594,
+        421.0656433105469,
+        46.63771438598633
+      ]
+    },
+    {
+      "label": "number",
+      "points": [
+        [
+          954.0948486328125,
+          72.82144165039062
+        ],
+        [
+          986.1884155273438,
+          90.53398132324219
+        ]
+      ],
+      "group_id": 2,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.744195, \"reading_order\": 2, \"source_label\": \"number\", \"vlm_label\": \"number\", \"vlm_reading_rank\": 2}",
+      "pdlay_source_label": "number",
+      "pdlay_reading_order": 2,
+      "pdlay_vlm_reading_rank": 2,
+      "pdlay_raw_bbox_pdf": [
+        477.04742431640625,
+        36.41072082519531,
+        493.0942077636719,
+        45.266990661621094
+      ]
+    },
+    {
+      "label": "text",
+      "points": [
+        [
+          137.62635803222656,
+          142.61245727539062
+        ],
+        [
+          844.1708374023438,
+          358.03204345703125
+        ]
+      ],
+      "group_id": 3010199,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.963954, \"reading_order\": 3, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 3}",
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 3,
+      "pdlay_vlm_reading_rank": 3,
+      "pdlay_raw_bbox_pdf": [
+        68.81317901611328,
+        71.30622863769531,
+        422.0854187011719,
+        179.01602172851562
+      ]
+    },
+    {
+      "label": "text",
+      "points": [
+        [
+          137.8436737060547,
+          359.6302795410156
+        ],
+        [
+          843.4780883789062,
+          526.3645629882812
+        ]
+      ],
+      "group_id": 4,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.962823, \"reading_order\": 4, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 4}",
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 4,
+      "pdlay_vlm_reading_rank": 4,
+      "pdlay_raw_bbox_pdf": [
+        68.92183685302734,
+        179.8151397705078,
+        421.7390441894531,
+        263.1822814941406
+      ]
+    },
+    {
+      "label": "text",
+      "points": [
+        [
+          138.2302703857422,
+          526.9495849609375
+        ],
+        [
+          844.0232543945312,
+          1031.618896484375
+        ]
+      ],
+      "group_id": 5,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.967435, \"reading_order\": 5, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 5}",
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 5,
+      "pdlay_vlm_reading_rank": 5,
+      "pdlay_raw_bbox_pdf": [
+        69.1151351928711,
+        263.47479248046875,
+        422.0116271972656,
+        515.8094482421875
+      ]
+    },
+    {
+      "label": "paragraph_title",
+      "points": [
+        [
+          140.1529998779297,
+          1073.942626953125
+        ],
+        [
+          452.1138000488281,
+          1100.2332763671875
+        ]
+      ],
+      "group_id": 6,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.871637, \"reading_order\": 12, \"source_label\": \"paragraph_title\", \"vlm_label\": \"paragraph_title\", \"vlm_reading_rank\": 6}",
+      "pdlay_source_label": "paragraph_title",
+      "pdlay_reading_order": 12,
+      "pdlay_vlm_reading_rank": 6,
+      "pdlay_raw_bbox_pdf": [
+        70.07649993896484,
+        536.9713134765625,
+        226.05690002441406,
+        550.1166381835938
+      ]
+    },
+    {
+      "label": "text",
+      "points": [
+        [
+          137.95620727539062,
+          1126.6883544921875
+        ],
+        [
+          844.8409423828125,
+          1223.8822021484375
+        ]
+      ],
+      "group_id": 7010198,
+      "shape_type": "rectangle",
+      "flags": {},
+      "description": "{\"confidence\": 0.951178, \"reading_order\": 13, \"source_label\": \"text\", \"vlm_label\": \"text\", \"vlm_reading_rank\": 7}",
+      "pdlay_source_label": "text",
+      "pdlay_reading_order": 13,
+      "pdlay_vlm_reading_rank": 7,
+      "pdlay_raw_bbox_pdf": [
+        68.97810363769531,
+        563.3441772460938,
+        422.42047119140625,
+        611.9411010742188
+      ]
+    }
+  ],
+  "imagePath": "M_Methods_in_Behavioral_Research_13_v_sm_PDF_Methonds_in_Behavioral_Rese__Ch_12_pg_259_269_Methods_in_Behavioral_Research_13_th__c11c3d98a9__page_0001.png",
+  "imageData": null,
+  "imageHeight": 1314,
+  "imageWidth": 1062,
+  "sample_id": "M_Methods_in_Behavioral_Research_13_v_sm_PDF_Methonds_in_Behavioral_Rese__Ch_12_pg_259_269_Methods_in_Behavioral_Research_13_th__c11c3d98a9",
+  "page_index": 1,
+  "vlm_source": "C:\\Users\\delevetta\\PDLay\\data\\vlm_chapter_excerpts_textbook_gemini_vertex\\M_Methods_in_Behavioral_Research_13_v_sm_PDF_Methonds_in_Behavioral_Rese__Ch_12_pg_259_269_Methods_in_Behavioral_Research_13_th__c11c3d98a9\\page_0001_vlm_prelayout.json",
+  "vlm_pass_kind": "continuation",
+  "vlm_continuation_source": "C:\\Users\\delevetta\\PDLay\\data\\annotation\\labeled_data\\M_Methods_in_Behavioral_Research_13_v_sm_PDF_Methonds_in_Behavioral_Rese__Ch_12_pg_259_269_Methods_in_Behavioral_Research_13_th__c11c3d98a9__page_0001.json"
+}
